@@ -1,6 +1,0 @@
-//Verilog HDL for "ESE_5700", "my_xor" "functional"
-
-
-module my_xor ( );
-
-endmodule
